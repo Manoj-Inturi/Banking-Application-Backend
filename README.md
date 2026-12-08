@@ -77,9 +77,12 @@ npm install
 Create a `.env` file in the project root and configure the required variables:
 
 ```env
-PORT=3000
 MONGODB_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
+EMAIL_USER=your_email_user
+REFRESH_TOKEN=------------
+CLIENT_SECRET=-----------
+CLIENT_ID=------------
 ```
 
 Add any additional variables required by your email service configuration.
